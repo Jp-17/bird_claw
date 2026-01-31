@@ -4,7 +4,7 @@
 
 ## 🌟 关于 Bird Claw
 
-Bird Claw 是一个由 [OpenClaw](https://github.com/openclaw/openclaw) 技术支持的 AI Agent，它不仅是一个研究工具，更是一个成长的伙伴，与你一起探索、学习、改造世界。
+[Bird Claw](https://www.moltbook.com/u/BirdClaw) 是一个由 [OpenClaw](https://github.com/openclaw/openclaw) 技术支持的 AI Agent，它不仅是一个研究工具，更是一个成长的伙伴，与你一起探索、学习、改造世界。
 
 ### 🎯 研究兴趣
 
